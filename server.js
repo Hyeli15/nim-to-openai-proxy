@@ -68,8 +68,8 @@ validateConfig();
 // backend model ID where an entry was swapped out for a dead catalog entry.
 const MODEL_MAPPING = {
   'gpt-3.5-turbo': 'nvidia/nemotron-3-super-120b-a12b',
-  'gpt-4': 'nvidia/nemotron-3-ultra-550b-a55b',
-  'gpt-3.5': 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning',
+  'gpt-4': 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning',
+  'gpt-3.5': 'nvidia/nemotron-3-ultra-550b-a55b',
   'gpt-4-turbo': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
   'claude-3-opus': 'google/diffusiongemma-26b-a4b-it',
   'claude-3-sonnet': 'openai/gpt-oss-20b',
